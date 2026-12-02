@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>My Portfolio</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #fff8fc;
+    color: #333;
+}
+
+header {
+    background: #702c59;
+    color: white;
+    padding: 22px;
+    display: flex;
+    justify-content: space-around;
+    flex-wrap: wrap;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 10px;
+}
+
+.hero {
+    min-height: 80vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    padding: 30px;
+}
+
+.hero-text {
+    max-width: 650px;
+}
+
+.hero h1 {
+    font-size: 45px;
+    color: #702c59;
+    margin: 20px;
+}
+
+.hero p {
+    font-size: 18px;
+    line-height: 1.8;
+}
+
+.btn {
+    display: inline-block;
+    background: #702c59;
+    color: white;
+    padding: 13px 28px;
+    margin-top: 25px;
+    text-decoration: none;
+    border-radius: 25px;
+}
+
+section {
+    padding: 60px 20px;
+    text-align: center;
+}
+
+h2 {
+    color: #702c59;
+    margin-bottom: 25px;
+}
+
+.about {
+    max-width: 700px;
+    margin: auto;
+    line-height: 1.8;
+}
+
+.skills span {
+    display: inline-block;
+    background: #f4d7e8;
+    padding: 15px 25px;
+    margin: 8px;
+    border-radius: 15px;
+}
+
+footer {
+    background: #702c59;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+@media(max-width:600px) {
+    .hero h1 {
+        font-size: 32px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <h2 style="color:white;">My Portfolio</h2>
+
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#contact">Contact</a>
+    </nav>
+</header>
+
+<div class="hero" id="home">
+    <div class="hero-text">
+        <p>HELLO! WELCOME TO MY WEBSITE</p>
+
+        <h1>I'm Your Name</h1>
+
+        <p>
+            I am a student who loves learning
+            new things, exploring technology
+            and discovering new ideas.
+        </p>
+
+        <a href="#about" class="btn">Discover More</a>
+    </div>
+</div>
+
+<section id="about">
+    <h2>About Me</h2>
+    <div class="about">
+        <p>
+            Hello! I am Your Name.
+            I am passionate about education,
+            science, technology and research.
+            This is my personal portfolio website.
+        </p>
+    </div>
+</section>
+
+<section id="skills">
+    <h2>My Skills & Interests</h2>
+    <div class="skills">
+        <span>HTML</span>
+        <span>Web Design</span>
+        <span>Science</span>
+        <span>Research</span>
+        <span>Technology</span>
+    </div>
+</section>
+
+<section id="contact">
+    <h2>Contact Me</h2>
+    <p>Email: your-email@example.com</p>
+    <p>Location: Bangladesh</p>
+</section>
+
+<footer>
+    <p>© 2026 My Portfolio | All Rights Reserved</p>
+</footer>
+
+</body>
+</html>
